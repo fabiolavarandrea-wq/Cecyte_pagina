@@ -1,0 +1,195 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Implementa Software - Parcial 2</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #00995a, #00a86b, #00744c);
+        background-size: 300% 300%;
+        animation: moverFondo 10s ease infinite;
+        color: white;
+    }
+
+    @keyframes moverFondo {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .container {
+        width: 80%;
+        background: rgba(255,255,255,0.15);
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 15px;
+        backdrop-filter: blur(6px);
+    }
+
+    h1, h2 {
+        color: white;
+    }
+
+    .respuesta {
+        color: white;
+    }
+
+    /* ACCORDION */
+    .accordion-item {
+        margin-top: 15px;
+        border-radius: 12px;
+        overflow: hidden;
+        background: rgba(0,0,0,0.2);
+    }
+
+    .accordion-item input {
+        display: none;
+    }
+
+    .accordion-title {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        cursor: pointer;
+        font-weight: bold;
+        color: #ffe66d;
+        background: rgba(0,0,0,0.25);
+    }
+
+    .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 15px;
+        transition: max-height 0.4s ease, padding 0.4s ease;
+    }
+
+    .accordion-item input:checked ~ .accordion-content {
+        max-height: 250px;
+        padding: 15px;
+    }
+
+    .arrow {
+        transition: transform 0.3s ease;
+    }
+
+    .accordion-item input:checked + label .arrow {
+        transform: rotate(180deg);
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 18px;
+        background: #006C46;
+        color: white;
+        text-decoration: none;
+        border-radius: 12px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #00A86B;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>📘 Parcial 2</h1>
+
+    <h2>Bases de Datos</h2>
+
+    <p class="respuesta">
+        En este parcial se estudian y se realizan diferentes tipos de bases de Datos
+        con base a la infromación que te dan, los tipos de pruebas, creación de
+        manuales de usuario y tecnicos para entender mejor el programa.
+    </p>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p2t1">
+        <label class="accordion-title" for="p2t1">
+            Tipos de Pruebas
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Funcional: Basada en los requisitos y verificación del programa
+            </p>
+            <p>
+                No Funcional: Tienen en cuenta el comportamiento externo del software
+                y como funciona el sistema
+            </p>
+            <p>
+                Estructurales: Miden la totalidad de las pruebas y la validación del tipo.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p2t2">
+        <label class="accordion-title" for="p2t2">
+            Que elementos necesitas para crear un manual de usuario
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>1. Introducción: Explicación breve del proposito del sistema y su importancia.</p>
+            <p>2. Requisitos del sistema: Hardware y Software necesarios para su funcionamiento.</p>
+            <p>3. Instalación: Pasos DETALLADOS para instalar el sistema correctamente.</p>
+            <p>4. Inicio Rapido: Guia básica para comenzar a usar el sistema de inmediato.</p>
+            <p>5. Tipos de Funcionalidades: Explicación de cada función clave del sistema.</p>
+            <p>6. Configuración: Como personalizar el sistema según las necesidades del usuario.</p>
+            <p>7. Resolución de problemas: Soluciones o errores comunes y preguntas frecuentes.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p2t3">
+        <label class="accordion-title" for="p2t3">
+            Probelmas y Ejemplos de Bases de Datos
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Elabora una Base de Datos que se llame academico que incluya las siguientes
+                tablas propuestas:
+            </p>
+            <p>
+                Estudiantes, almacena la información de cada estudiante
+            </p>
+            <p>
+                Profesores, conteniendo los datos de todos los profesores
+            </p>
+            <p>
+                Clases, registrara las clases impartidas, relacionando estudiantes y profesores
+            </p>
+            <p>
+                Elavora el diagrama entidad relacional y el script de SQL, agrega 3 registros por
+                cada una de las tablas.
+            </p>
+            <p>
+                Profesores: ID, nombre y especialidad
+            </p>
+            <p>
+                Clases: ID nombreclase, ID profesor, Estudiantes: ID estudiante, nombre, edad, clase ID
+            </p>
+        </div>
+    </div>
+
+    <p>
+        Ver el siguiente PDF con fotos de algunos trabajos
+    </p>
+
+    <h2>📄 Documento PDF del Parcial</h2>
+
+    <a href="pdf/Implementa_2_parcial.pdf" class="btn" target="_blank">📖 Abrir PDF</a>
+    <a href="pdf/Implementa_2_parcial.pdf" class="btn" download>⬇ Descargar PDF</a>
+    <a href="implementa.html" class="btn">⬅ Regresar al inicio</a>
+</div>
+
+</body>
+</html>

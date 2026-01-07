@@ -1,0 +1,192 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Inglés - Parcial 3</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #0f6b3d, #00a86b, #0f6b3d);
+        background-size: 300% 300%;
+        animation: moverFondo 10s ease infinite;
+        color: white;
+    }
+
+    @keyframes moverFondo {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .container {
+        width: 80%;
+        background: rgba(255,255,255,0.15);
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 15px;
+        backdrop-filter: blur(6px);
+    }
+
+    .accordion-item {
+        background: rgba(0,0,0,0.2);
+        border-radius: 12px;
+        margin-bottom: 15px;
+        overflow: hidden;
+    }
+
+    .accordion-title {
+        background: #006c46;
+        padding: 15px;
+        font-weight: bold;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .accordion-title:hover {
+        background: #00a86b;
+        box-shadow: 0 0 10px #00ff9d;
+    }
+
+    .arrow { transition: transform 0.4s ease; }
+
+    .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        background: rgba(255,255,255,0.1);
+        transition: max-height 0.5s ease, padding 0.5s ease;
+        padding: 0 15px;
+    }
+
+    input { display: none; }
+
+    input:checked ~ .accordion-content {
+        max-height: 260px;
+        padding: 15px;
+    }
+
+    input:checked + label .arrow {
+        transform: rotate(180deg);
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 18px;
+        background: #006c46;
+        color: white;
+        text-decoration: none;
+        border-radius: 12px;
+        font-weight: bold;
+    }
+</style>
+
+<script>
+function toggleAccordion(clicked){
+    document.querySelectorAll('input[type="checkbox"]').forEach(c=>{
+        if(c!==clicked) c.checked=false;
+    });
+}
+</script>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🇬🇧 Inglés — Parcial 3</h1>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="i3t1" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="i3t1">
+            🧠 Simple Past Tense
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Uso del pasado simple para expresar acciones
+                que ocurrieron en el pasado con verbos regulares
+                e irregulares.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="i3t2" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="i3t2">
+            🗣 Asking and Answering Questions
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Formación de preguntas y respuestas cortas
+                utilizando auxiliares como do, does y did.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="i3t3" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="i3t3">
+            🏖 Talking About Experiences
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Expresar experiencias personales, viajes
+                y actividades usando frases sencillas.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="i3t4" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="i3t4">
+            🎯 Future Plans (Going To)
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Uso de "going to" para hablar sobre planes
+                e intenciones futuras.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="i3t5" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="i3t5">
+            📖 Reading and Writing Practice
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Lectura de textos cortos y redacción
+                de párrafos simples en inglés.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="i3t6" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="i3t6">
+            ✅ Conclusion
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                En este parcial el alumno consolida sus
+                conocimientos del idioma y mejora su
+                capacidad de comunicación básica en inglés.
+            </p>
+        </div>
+    </div>
+
+    <a href="pdf/ingles_parcial3.pdf" target="_blank" class="btn">📄 Abrir PDF</a>    
+    <br><br>
+    <a href="ingles.html" class="btn">⬅ Regresar</a>
+</div>
+
+</body>
+</html>

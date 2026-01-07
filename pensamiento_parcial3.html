@@ -1,0 +1,197 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Matemáticas - Parcial 3</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #0f6b3d, #00a86b, #0f6b3d);
+        background-size: 300% 300%;
+        animation: moverFondo 10s ease infinite;
+        color: white;
+    }
+
+    @keyframes moverFondo {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .container {
+        width: 80%;
+        background: rgba(255,255,255,0.15);
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 15px;
+        backdrop-filter: blur(6px);
+    }
+
+    .accordion-item {
+        background: rgba(0,0,0,0.2);
+        border-radius: 12px;
+        margin-bottom: 15px;
+        overflow: hidden;
+    }
+
+    .accordion-title {
+        background: #006c46;
+        padding: 15px;
+        font-weight: bold;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .accordion-title:hover {
+        background: #00a86b;
+        box-shadow: 0 0 10px #00ff9d;
+    }
+
+    .arrow {
+        transition: transform 0.4s ease;
+    }
+
+    .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        background: rgba(255,255,255,0.1);
+        transition: max-height 0.5s ease, padding 0.5s ease;
+        padding: 0 15px;
+    }
+
+    input { display: none; }
+
+    input:checked ~ .accordion-content {
+        max-height: 260px;
+        padding: 15px;
+    }
+
+    input:checked + label .arrow {
+        transform: rotate(180deg);
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 18px;
+        background: #006c46;
+        color: white;
+        text-decoration: none;
+        border-radius: 12px;
+        font-weight: bold;
+    }
+</style>
+
+<script>
+function toggleAccordion(clicked) {
+    document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+        if (cb !== clicked) cb.checked = false;
+    });
+}
+</script>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>📐 Matemáticas — Parcial 3</h1>
+    <p>Contenido del tercer parcial.</p>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p3t1" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="p3t1">
+            📈 Funciones
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>Concepto de función, dominio, rango y representación gráfica.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p3t2" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="p3t2">
+            📉 Estadística Básica
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>Tablas, gráficas y medidas de tendencia central: media, moda y mediana.</p>
+        </div>
+    </div>
+
+    <!-- Temas agregados -->
+    <div class="accordion-item">
+        <input type="checkbox" id="p3t3" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="p3t3">
+            📊 Probabilidad
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>Cálculo de probabilidad en eventos simples y situaciones cotidianas.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p3t4" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="p3t4">
+            📐 Geometría Analítica
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>Plano cartesiano, coordenadas y distancia entre dos puntos.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p3t5" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="p3t5">
+            🧮 Sistemas de Ecuaciones
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>Resolución de sistemas de ecuaciones sencillos por métodos básicos.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p3t6" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="p3t6">
+            📏 Áreas y Volúmenes
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>Cálculo de áreas y volúmenes de figuras y cuerpos geométricos.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p3t7" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="p3t7">
+            🧠 Aplicaciones Matemáticas
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>Uso de conceptos matemáticos para resolver problemas reales.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p3t8" onclick="toggleAccordion(this)">
+        <label class="accordion-title" for="p3t8">
+            ✅ Cierre del Curso
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>Repaso general y fortalecimiento de los conocimientos adquiridos durante el curso.</p>
+        </div>
+    </div>
+
+    <br><br>
+    <a href="pensamiento.html" class="btn">⬅ Regresar</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,426 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Cuestionarios CECyTEM</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg,#00744c,#00a86b,#00995a);
+    background-size:300% 300%;
+    animation:fondo 8s infinite;
+    color:white;
+}
+@keyframes fondo{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+.container{
+    width:80%;
+    margin:40px auto;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(6px);
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+}
+.section{ display:none; text-align:left; }
+.card{
+    background:rgba(0,0,0,0.25);
+    border-radius:14px;
+    padding:18px;
+    margin:18px 0;
+}
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:14px;
+    background:#006C46;
+    color:white;
+    cursor:pointer;
+    margin:10px;
+    font-size:16px;
+}
+.menu{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<!-- MENÚ -->
+<div id="menu" class="menu">
+<h1>📚 Cuestionarios CECyTEM</h1>
+<button onclick="mostrar('lc')">Lengua y Comunicación</button>
+<button onclick="mostrar('cs')">Codifica Software</button>
+<button onclick="mostrar('pm')">Pensamiento Matemático</button>
+</div>
+
+<!-- ================= LENGUA Y COMUNICACIÓN ================= -->
+<div id="lc" class="section">
+<h2>Lengua y Comunicación</h2>
+
+<div class="card"><strong>1.</strong> ¿Qué es un texto argumentativo?<br>
+<label><input type="radio" name="lc1" value="1"> Defiende una opinión</label>
+<label><input type="radio" name="lc1" value="0"> Cuenta una historia</label>
+<label><input type="radio" name="lc1" value="0"> Da instrucciones</label></div>
+
+<div class="card"><strong>2.</strong> ¿Qué es una tesis?<br>
+<label><input type="radio" name="lc2" value="1"> Idea principal del texto</label>
+<label><input type="radio" name="lc2" value="0"> Ejemplo</label>
+<label><input type="radio" name="lc2" value="0"> Conclusión</label></div>
+
+<div class="card"><strong>3.</strong> ¿Qué es un argumento?<br>
+<label><input type="radio" name="lc3" value="1"> Razón que apoya una idea</label>
+<label><input type="radio" name="lc3" value="0"> Un título</label>
+<label><input type="radio" name="lc3" value="0"> Una imagen</label></div>
+
+<div class="card"><strong>4.</strong> ¿Qué función tiene el conector “porque”?<br>
+<label><input type="radio" name="lc4" value="1"> Explicar causa</label>
+<label><input type="radio" name="lc4" value="0"> Comparar</label>
+<label><input type="radio" name="lc4" value="0"> Enumerar</label></div>
+
+<div class="card"><strong>5.</strong> ¿Qué es una idea secundaria?<br>
+<label><input type="radio" name="lc5" value="1"> Apoya la idea principal</label>
+<label><input type="radio" name="lc5" value="0"> El título</label>
+<label><input type="radio" name="lc5" value="0"> La conclusión</label></div>
+
+<div class="card"><strong>6.</strong> ¿Qué tipo de texto busca convencer?<br>
+<label><input type="radio" name="lc6" value="1"> Argumentativo</label>
+<label><input type="radio" name="lc6" value="0"> Narrativo</label>
+<label><input type="radio" name="lc6" value="0"> Descriptivo</label></div>
+
+<div class="card"><strong>7.</strong> ¿Qué es la conclusión?<br>
+<label><input type="radio" name="lc7" value="1"> Cierre del texto</label>
+<label><input type="radio" name="lc7" value="0"> Introducción</label>
+<label><input type="radio" name="lc7" value="0"> Argumento</label></div>
+
+<div class="card"><strong>8.</strong> ¿Qué es un texto expositivo?<br>
+<label><input type="radio" name="lc8" value="1"> Explica un tema</label>
+<label><input type="radio" name="lc8" value="0"> Opina</label>
+<label><input type="radio" name="lc8" value="0"> Narra</label></div>
+
+<div class="card"><strong>9.</strong> ¿Qué es una fuente confiable?<br>
+<label><input type="radio" name="lc9" value="1"> Información verificada</label>
+<label><input type="radio" name="lc9" value="0"> Opinión personal</label>
+<label><input type="radio" name="lc9" value="0"> Rumor</label></div>
+
+<div class="card"><strong>10.</strong> ¿Qué es el resumen?<br>
+<label><input type="radio" name="lc10" value="1"> Versión corta del texto</label>
+<label><input type="radio" name="lc10" value="0"> Opinión</label>
+<label><input type="radio" name="lc10" value="0"> Crítica</label></div>
+
+<!-- 11–20 -->
+<div class="card"><strong>11.</strong> ¿Qué es el lenguaje formal?<br>
+<label><input type="radio" name="lc11" value="1"> Lenguaje correcto y respetuoso</label>
+<label><input type="radio" name="lc11" value="0"> Lenguaje coloquial</label>
+<label><input type="radio" name="lc11" value="0"> Lenguaje vulgar</label></div>
+
+<div class="card"><strong>12.</strong> ¿Qué es el lenguaje informal?<br>
+<label><input type="radio" name="lc12" value="1"> Lenguaje cotidiano</label>
+<label><input type="radio" name="lc12" value="0"> Lenguaje técnico</label>
+<label><input type="radio" name="lc12" value="0"> Lenguaje científico</label></div>
+
+<div class="card"><strong>13.</strong> ¿Qué es una cita textual?<br>
+<label><input type="radio" name="lc13" value="1"> Texto copiado exactamente</label>
+<label><input type="radio" name="lc13" value="0"> Opinión personal</label>
+<label><input type="radio" name="lc13" value="0"> Resumen</label></div>
+
+<div class="card"><strong>14.</strong> ¿Qué es la paráfrasis?<br>
+<label><input type="radio" name="lc14" value="1"> Explicar con tus palabras</label>
+<label><input type="radio" name="lc14" value="0"> Copiar</label>
+<label><input type="radio" name="lc14" value="0"> Citar</label></div>
+
+<div class="card"><strong>15.</strong> ¿Qué es el punto y coma?<br>
+<label><input type="radio" name="lc15" value="1"> Separar ideas relacionadas</label>
+<label><input type="radio" name="lc15" value="0"> Terminar texto</label>
+<label><input type="radio" name="lc15" value="0"> Preguntar</label></div>
+
+<div class="card"><strong>16.</strong> ¿Qué es el acento gráfico?<br>
+<label><input type="radio" name="lc16" value="1"> Marca de pronunciación</label>
+<label><input type="radio" name="lc16" value="0"> Signo matemático</label>
+<label><input type="radio" name="lc16" value="0"> Letra</label></div>
+
+<div class="card"><strong>17.</strong> ¿Qué es un texto digital?<br>
+<label><input type="radio" name="lc17" value="1"> Texto en formato electrónico</label>
+<label><input type="radio" name="lc17" value="0"> Texto impreso</label>
+<label><input type="radio" name="lc17" value="0"> Texto oral</label></div>
+
+<div class="card"><strong>18.</strong> ¿Qué es la coherencia?<br>
+<label><input type="radio" name="lc18" value="1"> Relación lógica de ideas</label>
+<label><input type="radio" name="lc18" value="0"> Ortografía</label>
+<label><input type="radio" name="lc18" value="0"> Diseño</label></div>
+
+<div class="card"><strong>19.</strong> ¿Qué es la cohesión?<br>
+<label><input type="radio" name="lc19" value="1"> Unión entre oraciones</label>
+<label><input type="radio" name="lc19" value="0"> Tema</label>
+<label><input type="radio" name="lc19" value="0"> Título</label></div>
+
+<div class="card"><strong>20.</strong> ¿Qué es un texto multimodal?<br>
+<label><input type="radio" name="lc20" value="1"> Combina texto e imagen</label>
+<label><input type="radio" name="lc20" value="0"> Solo texto</label>
+<label><input type="radio" name="lc20" value="0"> Solo audio</label></div>
+
+<button onclick="calificar('lc')">Enviar</button>
+<button onclick="reiniciar('lc')">Reiniciar</button>
+<button onclick="regresar()">Regresar</button>
+<div id="resultado-lc"></div>
+</div>
+
+<!-- ================= CODIFICA SOFTWARE ================= -->
+<div id="cs" class="section">
+<h2>Codifica Software</h2>
+
+<!-- 20 preguntas alineadas a 2.º semestre -->
+<!-- Variables, algoritmos, condicionales, ciclos, funciones -->
+
+<div class="card"><strong>1.</strong> ¿Qué es un algoritmo?<br>
+<label><input type="radio" name="cs1" value="1"> Serie de pasos</label>
+<label><input type="radio" name="cs1" value="0"> Imagen</label>
+<label><input type="radio" name="cs1" value="0"> Archivo</label></div>
+
+<div class="card"><strong>2.</strong> ¿Qué es una variable?<br>
+<label><input type="radio" name="cs2" value="1"> Espacio para guardar datos</label>
+<label><input type="radio" name="cs2" value="0"> Error</label>
+<label><input type="radio" name="cs2" value="0"> Comentario</label></div>
+
+<div class="card"><strong>3.</strong> ¿Qué tipo de dato guarda texto?<br>
+<label><input type="radio" name="cs3" value="1"> String</label>
+<label><input type="radio" name="cs3" value="0"> Integer</label>
+<label><input type="radio" name="cs3" value="0"> Boolean</label></div>
+
+<div class="card"><strong>4.</strong> ¿Qué es un condicional?<br>
+<label><input type="radio" name="cs4" value="1"> Toma decisiones</label>
+<label><input type="radio" name="cs4" value="0"> Repite</label>
+<label><input type="radio" name="cs4" value="0"> Dibuja</label></div>
+
+<div class="card"><strong>5.</strong> ¿Qué hace un ciclo?<br>
+<label><input type="radio" name="cs5" value="1"> Repite instrucciones</label>
+<label><input type="radio" name="cs5" value="0"> Apaga</label>
+<label><input type="radio" name="cs5" value="0"> Guarda</label></div>
+
+<div class="card"><strong>6.</strong> ¿Qué es una función?<br>
+<label><input type="radio" name="cs6" value="1"> Bloque reutilizable</label>
+<label><input type="radio" name="cs6" value="0"> Error</label>
+<label><input type="radio" name="cs6" value="0"> Archivo</label></div>
+
+<div class="card"><strong>7.</strong> ¿Qué significa depurar?<br>
+<label><input type="radio" name="cs7" value="1"> Corregir errores</label>
+<label><input type="radio" name="cs7" value="0"> Ejecutar</label>
+<label><input type="radio" name="cs7" value="0"> Guardar</label></div>
+
+<div class="card"><strong>8.</strong> ¿Qué es la sintaxis?<br>
+<label><input type="radio" name="cs8" value="1"> Reglas del lenguaje</label>
+<label><input type="radio" name="cs8" value="0"> Diseño</label>
+<label><input type="radio" name="cs8" value="0"> Hardware</label></div>
+
+<div class="card"><strong>9.</strong> ¿Qué es un IDE?<br>
+<label><input type="radio" name="cs9" value="1"> Entorno de desarrollo</label>
+<label><input type="radio" name="cs9" value="0"> Navegador</label>
+<label><input type="radio" name="cs9" value="0"> Sistema operativo</label></div>
+
+<div class="card"><strong>10.</strong> ¿Qué hace un operador lógico?<br>
+<label><input type="radio" name="cs10" value="1"> Compara condiciones</label>
+<label><input type="radio" name="cs10" value="0"> Guarda datos</label>
+<label><input type="radio" name="cs10" value="0"> Dibuja</label></div>
+
+<!-- 11–20 -->
+<div class="card"><strong>11.</strong> ¿Qué es pseudocódigo?<br>
+<label><input type="radio" name="cs11" value="1"> Algoritmo en lenguaje simple</label>
+<label><input type="radio" name="cs11" value="0"> Código real</label>
+<label><input type="radio" name="cs11" value="0"> Lenguaje máquina</label></div>
+
+<div class="card"><strong>12.</strong> ¿Qué es un comentario?<br>
+<label><input type="radio" name="cs12" value="1"> Texto explicativo</label>
+<label><input type="radio" name="cs12" value="0"> Error</label>
+<label><input type="radio" name="cs12" value="0"> Variable</label></div>
+
+<div class="card"><strong>13.</strong> ¿Qué es un error lógico?<br>
+<label><input type="radio" name="cs13" value="1"> El programa corre mal</label>
+<label><input type="radio" name="cs13" value="0"> No compila</label>
+<label><input type="radio" name="cs13" value="0"> Falta archivo</label></div>
+
+<div class="card"><strong>14.</strong> ¿Qué es un error de sintaxis?<br>
+<label><input type="radio" name="cs14" value="1"> Regla mal escrita</label>
+<label><input type="radio" name="cs14" value="0"> Error de lógica</label>
+<label><input type="radio" name="cs14" value="0"> Error de diseño</label></div>
+
+<div class="card"><strong>15.</strong> ¿Qué es compilar?<br>
+<label><input type="radio" name="cs15" value="1"> Traducir código</label>
+<label><input type="radio" name="cs15" value="0"> Ejecutar</label>
+<label><input type="radio" name="cs15" value="0"> Diseñar</label></div>
+
+<div class="card"><strong>16.</strong> ¿Qué es ejecutar?<br>
+<label><input type="radio" name="cs16" value="1"> Correr el programa</label>
+<label><input type="radio" name="cs16" value="0"> Guardar</label>
+<label><input type="radio" name="cs16" value="0"> Editar</label></div>
+
+<div class="card"><strong>17.</strong> ¿Qué es un operador aritmético?<br>
+<label><input type="radio" name="cs17" value="1"> Suma, resta, etc.</label>
+<label><input type="radio" name="cs17" value="0"> Texto</label>
+<label><input type="radio" name="cs17" value="0"> Comentario</label></div>
+
+<div class="card"><strong>18.</strong> ¿Qué es un bucle for?<br>
+<label><input type="radio" name="cs18" value="1"> Ciclo controlado</label>
+<label><input type="radio" name="cs18" value="0"> Condición</label>
+<label><input type="radio" name="cs18" value="0"> Variable</label></div>
+
+<div class="card"><strong>19.</strong> ¿Qué es un while?<br>
+<label><input type="radio" name="cs19" value="1"> Ciclo condicional</label>
+<label><input type="radio" name="cs19" value="0"> Función</label>
+<label><input type="radio" name="cs19" value="0"> Variable</label></div>
+
+<div class="card"><strong>20.</strong> ¿Para qué sirve programar?<br>
+<label><input type="radio" name="cs20" value="1"> Resolver problemas</label>
+<label><input type="radio" name="cs20" value="0"> Dibujar</label>
+<label><input type="radio" name="cs20" value="0"> Escribir textos</label></div>
+
+<button onclick="calificar('cs')">Enviar</button>
+<button onclick="reiniciar('cs')">Reiniciar</button>
+<button onclick="regresar()">Regresar</button>
+<div id="resultado-cs"></div>
+</div>
+
+<div id="pm" class="section">
+<h2>Pensamiento Matemático</h2>
+
+<div class="card"><strong>1.</strong> ¿Cuál es el resultado de 3²?<br>
+<label><input type="radio" name="pm1" value="1"> 9</label>
+<label><input type="radio" name="pm1" value="0"> 6</label>
+<label><input type="radio" name="pm1" value="0"> 12</label></div>
+
+<div class="card"><strong>2.</strong> ¿Cuál es la raíz cuadrada de 36?<br>
+<label><input type="radio" name="pm2" value="1"> 6</label>
+<label><input type="radio" name="pm2" value="0"> 12</label>
+<label><input type="radio" name="pm2" value="0"> 18</label></div>
+
+<div class="card"><strong>3.</strong> Resuelve la ecuación: x + 7 = 15<br>
+<label><input type="radio" name="pm3" value="1"> 8</label>
+<label><input type="radio" name="pm3" value="0"> 22</label>
+<label><input type="radio" name="pm3" value="0"> 7</label></div>
+
+<div class="card"><strong>4.</strong> Resuelve: 4x = 20<br>
+<label><input type="radio" name="pm4" value="1"> 5</label>
+<label><input type="radio" name="pm4" value="0"> 4</label>
+<label><input type="radio" name="pm4" value="0"> 20</label></div>
+
+<div class="card"><strong>5.</strong> ¿Qué es una razón?<br>
+<label><input type="radio" name="pm5" value="1"> Comparación entre dos cantidades</label>
+<label><input type="radio" name="pm5" value="0"> Una suma</label>
+<label><input type="radio" name="pm5" value="0"> Una resta</label></div>
+
+<div class="card"><strong>6.</strong> ¿Qué es una proporción?<br>
+<label><input type="radio" name="pm6" value="1"> Igualdad entre dos razones</label>
+<label><input type="radio" name="pm6" value="0"> Una división</label>
+<label><input type="radio" name="pm6" value="0"> Una resta</label></div>
+
+<div class="card"><strong>7.</strong> Si 5 cuadernos cuestan $50, ¿cuánto cuestan 2?<br>
+<label><input type="radio" name="pm7" value="1"> $20</label>
+<label><input type="radio" name="pm7" value="0"> $25</label>
+<label><input type="radio" name="pm7" value="0"> $10</label></div>
+
+<div class="card"><strong>8.</strong> ¿Cuál es el 20% de 200?<br>
+<label><input type="radio" name="pm8" value="1"> 40</label>
+<label><input type="radio" name="pm8" value="0"> 20</label>
+<label><input type="radio" name="pm8" value="0"> 80</label></div>
+
+<div class="card"><strong>9.</strong> ¿Cuál es el 50% de 60?<br>
+<label><input type="radio" name="pm9" value="1"> 30</label>
+<label><input type="radio" name="pm9" value="0"> 20</label>
+<label><input type="radio" name="pm9" value="0"> 40</label></div>
+
+<div class="card"><strong>10.</strong> ¿Cuál es el perímetro de un cuadrado de lado 6 cm?<br>
+<label><input type="radio" name="pm10" value="1"> 24 cm</label>
+<label><input type="radio" name="pm10" value="0"> 36 cm</label>
+<label><input type="radio" name="pm10" value="0"> 12 cm</label></div>
+
+<div class="card"><strong>11.</strong> ¿Cuál es el área de un cuadrado de lado 5 cm?<br>
+<label><input type="radio" name="pm11" value="1"> 25 cm²</label>
+<label><input type="radio" name="pm11" value="0"> 20 cm²</label>
+<label><input type="radio" name="pm11" value="0"> 10 cm²</label></div>
+
+<div class="card"><strong>12.</strong> ¿Cuál es el perímetro de un rectángulo de 8 y 4 cm?<br>
+<label><input type="radio" name="pm12" value="1"> 24 cm</label>
+<label><input type="radio" name="pm12" value="0"> 32 cm</label>
+<label><input type="radio" name="pm12" value="0"> 12 cm</label></div>
+
+<div class="card"><strong>13.</strong> ¿Cuál es el área de un rectángulo de 6 × 3?<br>
+<label><input type="radio" name="pm13" value="1"> 18</label>
+<label><input type="radio" name="pm13" value="0"> 9</label>
+<label><input type="radio" name="pm13" value="0"> 12</label></div>
+
+<div class="card"><strong>14.</strong> ¿Cuál es el resultado de 2³?<br>
+<label><input type="radio" name="pm14" value="1"> 8</label>
+<label><input type="radio" name="pm14" value="0"> 6</label>
+<label><input type="radio" name="pm14" value="0"> 4</label></div>
+
+<div class="card"><strong>15.</strong> ¿Qué tipo de ecuación es: x + 4 = 9?<br>
+<label><input type="radio" name="pm15" value="1"> Lineal</label>
+<label><input type="radio" name="pm15" value="0"> Cuadrática</label>
+<label><input type="radio" name="pm15" value="0"> Exponencial</label></div>
+
+<div class="card"><strong>16.</strong> Resuelve: x − 3 = 7<br>
+<label><input type="radio" name="pm16" value="1"> 10</label>
+<label><input type="radio" name="pm16" value="0"> 4</label>
+<label><input type="radio" name="pm16" value="0"> 7</label></div>
+
+<div class="card"><strong>17.</strong> ¿Cuál es el resultado de 18 ÷ 3?<br>
+<label><input type="radio" name="pm17" value="1"> 6</label>
+<label><input type="radio" name="pm17" value="0"> 9</label>
+<label><input type="radio" name="pm17" value="0"> 3</label></div>
+
+<div class="card"><strong>18.</strong> ¿Cuál es el 25% de 80?<br>
+<label><input type="radio" name="pm18" value="1"> 20</label>
+<label><input type="radio" name="pm18" value="0"> 40</label>
+<label><input type="radio" name="pm18" value="0"> 60</label></div>
+
+<div class="card"><strong>19.</strong> ¿Cuál es una potencia?<br>
+<label><input type="radio" name="pm19" value="1"> Multiplicación repetida</label>
+<label><input type="radio" name="pm19" value="0"> Suma</label>
+<label><input type="radio" name="pm19" value="0"> División</label></div>
+
+<div class="card"><strong>20.</strong> Si 6 kg cuestan $90, ¿cuánto cuestan 10 kg?<br>
+<label><input type="radio" name="pm20" value="1"> $150</label>
+<label><input type="radio" name="pm20" value="0"> $120</label>
+<label><input type="radio" name="pm20" value="0"> $180</label></div>
+
+<button onclick="calificar('pm')">Enviar</button>
+<button onclick="reiniciar('pm')">Reiniciar</button>
+<button onclick="regresar()">Regresar</button>
+<div id="resultado-pm"></div>
+</div>
+
+
+<script>
+function mostrar(id){
+menu.style.display='none';
+document.querySelectorAll('.section').forEach(s=>s.style.display='none');
+document.getElementById(id).style.display='block';
+}
+function regresar(){
+document.querySelectorAll('.section').forEach(s=>s.style.display='none');
+menu.style.display='flex';
+}
+function calificar(id){
+const s=document.getElementById(id);
+let puntos=0;
+const total=s.querySelectorAll('input[value="1"]').length;
+s.querySelectorAll('input:checked').forEach(r=>puntos+=parseInt(r.value));
+document.getElementById(`resultado-${id}`).innerHTML=
+"Calificación: "+Math.round((puntos/total)*10);
+}
+function reiniciar(id){
+const s=document.getElementById(id);
+s.querySelectorAll('input').forEach(r=>r.checked=false);
+document.getElementById(`resultado-${id}`).innerHTML="";
+}
+</script>
+
+</body>
+</html>

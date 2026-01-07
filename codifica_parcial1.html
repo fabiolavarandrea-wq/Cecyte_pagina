@@ -1,0 +1,276 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Codifica Software - Parcial 1</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #00995a, #00a86b, #00744c);
+        background-size: 300% 300%;
+        animation: moverFondo 10s ease infinite;
+        color: white;
+    }
+
+    @keyframes moverFondo {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .container {
+        width: 80%;
+        background: rgba(255,255,255,0.15);
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 15px;
+        backdrop-filter: blur(6px);
+    }
+
+    .accordion-item {
+        margin-top: 20px;
+        border-radius: 12px;
+        overflow: hidden;
+        background: rgba(0,0,0,0.25);
+    }
+
+    .accordion-item input { display: none; }
+
+    .accordion-title {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px;
+        cursor: pointer;
+        font-weight: bold;
+        color: #ffe66d;
+    }
+
+    .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 15px;
+        transition: max-height 0.4s ease, padding 0.4s ease;
+    }
+
+    .accordion-item input:checked ~ .accordion-content {
+        max-height: 300px;
+        padding: 15px;
+    }
+
+    .arrow { transition: transform 0.3s ease; }
+
+    .accordion-item input:checked + label .arrow {
+        transform: rotate(180deg);
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 18px;
+        background: #006C46;
+        color: white;
+        text-decoration: none;
+        border-radius: 12px;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>💻 Parcial 1</h1>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p1">
+        <label class="accordion-title" for="p1">
+            IDE
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>¿Qué es un IDE?</p>
+            <p>"Entorno de desarrollo interpretado":</p>
+            <p>Es el escenario digital utilizado en "PROGRAMACIÓN" para desarrollar aplicaciones,
+                juegos, etc. Hace que la tarea del "programador" sea más sencilla gracias a las
+                herramientas incorporadas: compiladores, depuradores, bibliotecas, esto se
+                traduce como aumento en la productividad.
+                Es impresindible tanto en el ambito del desarrollo de aplicaciones.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p2">
+        <label class="accordion-title" for="p2">
+            Caracteristicas de un IDE
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                1. Editor de Código
+            </p>
+            <p>
+                2. Compilador
+            </p>
+            <p>
+                3. Depurador o debugger
+            </p>
+            <p>
+                4. Linker
+            </p>
+            <p>
+                5. Refactorización de Código
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p3">
+        <label class="accordion-title" for="p3">
+            Principales IDES
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                1. Elipse: código abierto y multiplataforma
+                Se emplea en JAVA, JSP, C, C++, PYTHON, RUBI, PHP, etc.
+            </p>
+            <p>
+                2. NetBeans: código abierto y gratuito, empleado en
+                JAVA, PHP, C++, HTML, etc.
+            </p>
+            <p>
+                3. Visual Studio: crea código, depura errores o realiza pruebas en el
+                desarrollo de aplicaciones.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p4">
+        <label class="accordion-title" for="p4">
+            Como hacer la instalación de NetBeans para nuestro proyecto
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Para instalar NetBeans se necesita como minimo: 781 MB de espacio en el disco duro,
+                512 MB de RAM, procesador intel Pehtinull a 800 MHz, compatible con windows, macOS y
+                linux. Kit de desarrollo de JAVA JOK
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p5">
+        <label class="accordion-title" for="p5">
+            Pasos para Instalar NetBeans
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                1. Descargar la ultima versión de NetBeans, que corresponda al sistema operativo
+            </p>
+            <p>
+                2. Ejecutar el instalador
+            </p>
+            <p>
+                3. Aceptar los términos de licencia
+            </p>
+            <p>
+                4. Seleccionar la ubicación para instalar:
+                enlace JOK, open JOK 12.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p6">
+        <label class="accordion-title" for="p6">
+            Tipos de funciones del ciclo for
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Condición: if(a>b){
+                    system...
+                }else
+                   system
+            </p>
+            <p>
+                Ciclo for
+                for(i= 1, <=10., i++){
+
+                }
+                if anidado
+                if(){
+
+                }
+                else{
+                    if(&&)}
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p7">
+        <label class="accordion-title">
+            Programación Orientada a Objetos
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Es un programa basado en la orientación de onjetos que encapsula datos y métodos.
+            </p>
+            <p>
+                Permite Organizar código y resctructurarlo en módulos reutilizables. Tambien se
+                basa en la simulación de objetos reales dentro del Software
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p8">
+        <label class="accordion-title" for="p8">
+            Beneficios de la Programación Orientada a Objetos
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Modularidad: código reutilizable y organizado
+            </p>
+            <p>
+                Mantenibilidad: puedes modificar código sin afectar otras partes del sistema
+            </p>
+            <p>
+                Reutilización: invoca el código para usarlo en el sistema
+            </p>
+            <p>
+                Escalabilidad: facilita la expanción del sistema
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p9">
+        <label class="accordion-title" for="p9">
+            ¿Qué es una clase?
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Una construcción que se usa como plantilla para crear objetos,
+                describe el comportamiento  y es un metodo despues de una determinada instancia.
+            </p>
+        </div>
+    </div>
+
+    <a href="pdf/Codifica_1_parcial.pdf" target="_blank" class="btn">📄 Abrir PDF</a>
+    <a href="pdf/Codifica_1_parcial.pdf" class="btn" download>⬇ Descargar PDF</a>
+    <br><br>
+    <a href="codifica.html" class="btn">⬅ Regresar al inicio</a>
+</div>
+
+</body>
+</html>

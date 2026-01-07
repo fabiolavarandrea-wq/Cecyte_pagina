@@ -1,0 +1,220 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CECyTEM</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f3f3f3;
+        display: flex;
+    }
+
+    @keyframes slideMenu {
+        0% { transform: translateX(-250px); opacity: 0; }
+        100% { transform: translateX(0); opacity: 1; }
+    }
+
+    #sidebar {
+        width: 230px;
+        background: #006C46;
+        color: white;
+        height: 100vh;
+        position: fixed;
+        left: 0;
+        top: 0;
+        padding-top: 20px;
+        box-shadow: 2px 0 10px rgba(0,0,0,0.2);
+        animation: slideMenu 0.7s ease forwards;
+    }
+
+    #logoCECYTEM {
+        width: 120px;
+        display: block;
+        margin: auto;
+        margin-bottom: 20px;
+        filter: drop-shadow(0 0 8px rgba(0,255,150,0.4));
+        transition: transform 0.35s ease, filter 0.35s ease;
+    }
+
+    #logoCECYTEM:hover {
+        transform: translateY(-5px) scale(1.08);
+        filter: drop-shadow(0 0 18px rgba(0,255,150,0.8));
+    }
+
+    #sidebar a {
+        display: block;
+        padding: 15px;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+        cursor: pointer;
+    }
+
+    #sidebar a:hover {
+        background: #00A86B;
+        box-shadow: 0 0 10px #00ff9d;
+    }
+
+    .activo {
+        background: #004d32 !important;
+    }
+
+    .submenu {
+        display: none;
+        background: #00895c;
+    }
+
+    .submenu a {
+        padding-left: 30px;
+    }
+
+    .desplegable:hover .submenu {
+        display: block;
+    }
+
+    #contenido {
+        margin-left: 250px;
+        padding: 20px;
+        width: calc(100% - 250px);
+    }
+
+    .hero {
+        width: 100%;
+        height: 300px;
+        border-radius: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 38px;
+        font-weight: bold;
+        padding: 20px;
+        background: linear-gradient(130deg, #00744c, #00a56f, #00995a);
+        background-size: 300% 300%;
+        animation: gradientMove 8s ease infinite;
+    }
+
+    .hero img {
+        width: 90px;
+        margin-bottom: 15px;
+        filter: drop-shadow(0 0 10px rgba(0,255,150,0.7));
+    }
+
+    @keyframes gradientMove {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    #visor {
+        width: 100%;
+        height: 600px;
+        border: none;
+        display: none;
+        border-radius: 15px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    #datos {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: rgba(255,255,255,0.35);
+        backdrop-filter: blur(6px);
+        padding: 15px 20px;
+        border-radius: 15px;
+        color: black;
+        font-weight: bold;
+        width: 210px;
+        cursor: grab;
+        border: 2px solid #00ff9d;
+        box-shadow: 0 0 12px #00ff9d;
+    }
+
+    #subir {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        padding: 15px 20px;
+        background: #006C46;
+        color: white;
+        border-radius: 50px;
+        text-decoration: none;
+    }
+</style>
+</head>
+
+<body>
+
+<div id="sidebar">
+    <img src="logo_cecytem.png" id="logoCECYTEM">
+
+    <a onclick="mostrarInicio()" class="link activo">🏠 Inicio</a>
+
+    <div class="desplegable">
+        <a>📘 Asignaturas ▼</a>
+        <div class="submenu">
+            <a onclick="cargar('implementa.html')" class="link">📗 Implementa Software</a>
+            <a onclick="cargar('codifica.html')" class="link">💻 Codifica Software</a>
+            <a onclick="cargar('lengua.html')" class="link">📝 Lengua y Comunicación</a>
+            <a onclick="cargar('ingles.html')" class="link">🇬🇧 Inglés</a>
+            <a onclick="cargar('pensamiento.html')" class="link">➗ Pensamiento Matematico</a>
+        </div>
+    </div>
+
+    <!-- SECCIONES ACTIVAS -->
+    <a onclick="cargar('cuestionarios.html')" class="link">📝 Cuestionarios</a>
+</div>
+
+<div id="datos">
+    <div>Visitas: <span id="visitas"></span></div>
+    <div id="fecha"></div>
+    <div id="hora"></div>
+</div>
+
+<div id="contenido">
+    <div class="hero" id="inicio">
+        <img src="logo_cecytem.png">
+        Bienvenidos al CECyTEM
+    </div>
+    <iframe id="visor"></iframe>
+</div>
+
+<a href="#inicio" id="subir">↑</a>
+
+<script>
+let v = sessionStorage.getItem("visitas") || 0;
+sessionStorage.setItem("visitas", ++v);
+document.getElementById("visitas").textContent = v;
+
+function actualizarTiempo() {
+    let f = new Date();
+    hora.textContent = f.toLocaleTimeString();
+    fecha.textContent = f.toLocaleDateString();
+}
+setInterval(actualizarTiempo, 1000);
+actualizarTiempo();
+
+function cargar(p) {
+    inicio.style.display = "none";
+    visor.style.display = "block";
+    visor.src = p;
+    document.querySelectorAll(".link").forEach(l => l.classList.remove("activo"));
+    event.target.classList.add("activo");
+}
+
+function mostrarInicio() {
+    visor.style.display = "none";
+    inicio.style.display = "flex";
+    document.querySelectorAll(".link").forEach(l => l.classList.remove("activo"));
+}
+</script>
+
+</body>
+</html>

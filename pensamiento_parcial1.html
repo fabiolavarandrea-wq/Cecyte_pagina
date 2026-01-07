@@ -1,0 +1,228 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Matemáticas - Parcial 1</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #0f6b3d, #00a86b, #0f6b3d);
+        background-size: 300% 300%;
+        animation: moverFondo 10s ease infinite;
+        color: white;
+    }
+
+    @keyframes moverFondo {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .container {
+        width: 80%;
+        background: rgba(255,255,255,0.15);
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 15px;
+        backdrop-filter: blur(6px);
+    }
+
+    h1, p {
+        color: white;
+    }
+
+    .accordion {
+        margin-top: 25px;
+    }
+
+    .accordion-item {
+        background: rgba(0, 0, 0, 0.2);
+        border-radius: 12px;
+        margin-bottom: 15px;
+        overflow: hidden;
+    }
+
+    .accordion-title {
+        background: #006c46;
+        padding: 15px;
+        font-weight: bold;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: 0.3s;
+    }
+
+    .accordion-title:hover {
+        background: #00a86b;
+        box-shadow: 0 0 10px #00ff9d;
+    }
+
+    .arrow {
+        transition: transform 0.4s ease;
+    }
+
+    .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        background: rgba(255,255,255,0.1);
+        transition: max-height 0.5s ease, padding 0.5s ease;
+        padding: 0 15px;
+    }
+
+    input[type="checkbox"] {
+        display: none;
+    }
+
+    input[type="checkbox"]:checked ~ .accordion-content {
+        max-height: 260px;
+        padding: 15px;
+    }
+
+    input[type="checkbox"]:checked + label .arrow {
+        transform: rotate(180deg);
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 18px;
+        background: #006c46;
+        color: white;
+        text-decoration: none;
+        border-radius: 12px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #00a86b;
+        box-shadow: 0 0 10px #00ff9d;
+    }
+</style>
+
+<script>
+    function toggleAccordion(clicked) {
+        const checkboxes = document.querySelectorAll('.accordion-item input[type="checkbox"]');
+        checkboxes.forEach(box => {
+            if (box !== clicked) {
+                box.checked = false;
+            }
+        });
+    }
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h1>📐 Matemáticas — Parcial 1</h1>
+    <p>Da clic para abrir o volver a dar clic para cerrar.</p>
+
+    <div class="accordion">
+
+        <div class="accordion-item">
+            <input type="checkbox" id="tema1" onclick="toggleAccordion(this)">
+            <label class="accordion-title" for="tema1">
+                🔢 Operaciones Básicas
+                <span class="arrow">▼</span>
+            </label>
+            <div class="accordion-content">
+                <p>Suma, resta, multiplicación y división con números enteros y fracciones.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <input type="checkbox" id="tema2" onclick="toggleAccordion(this)">
+            <label class="accordion-title" for="tema2">
+                📘 Álgebra
+                <span class="arrow">▼</span>
+            </label>
+            <div class="accordion-content">
+                <p>Variables, expresiones algebraicas y ecuaciones de primer grado.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <input type="checkbox" id="tema3" onclick="toggleAccordion(this)">
+            <label class="accordion-title" for="tema3">
+                📐 Geometría
+                <span class="arrow">▼</span>
+            </label>
+            <div class="accordion-content">
+                <p>Perímetros, áreas, figuras geométricas y ángulos.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <input type="checkbox" id="tema4" onclick="toggleAccordion(this)">
+            <label class="accordion-title" for="tema4">
+                🧠 Resolución de Problemas
+                <span class="arrow">▼</span>
+            </label>
+            <div class="accordion-content">
+                <p>Aplicación del razonamiento matemático en situaciones reales.</p>
+            </div>
+        </div>
+
+        <!-- Temas agregados -->
+        <div class="accordion-item">
+            <input type="checkbox" id="tema5" onclick="toggleAccordion(this)">
+            <label class="accordion-title" for="tema5">
+                📊 Números Decimales y Fracciones
+                <span class="arrow">▼</span>
+            </label>
+            <div class="accordion-content">
+                <p>Conversión entre fracciones y decimales, comparación y operaciones básicas.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <input type="checkbox" id="tema6" onclick="toggleAccordion(this)">
+            <label class="accordion-title" for="tema6">
+                📏 Medidas y Unidades
+                <span class="arrow">▼</span>
+            </label>
+            <div class="accordion-content">
+                <p>Uso de unidades de longitud, masa, capacidad y tiempo.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <input type="checkbox" id="tema7" onclick="toggleAccordion(this)">
+            <label class="accordion-title" for="tema7">
+                📈 Introducción a Gráficas
+                <span class="arrow">▼</span>
+            </label>
+            <div class="accordion-content">
+                <p>Interpretación de tablas, gráficas de barras y gráficas sencillas.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <input type="checkbox" id="tema8" onclick="toggleAccordion(this)">
+            <label class="accordion-title" for="tema8">
+                ✅ Repaso General
+                <span class="arrow">▼</span>
+            </label>
+            <div class="accordion-content">
+                <p>Revisión y consolidación de los conocimientos adquiridos durante el parcial.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <a href="pdf/matematicas_parcial1.pdf" target="_blank" class="btn">📄 Abrir PDF</a>
+
+    <a href="pdf/matematicas_parcial1.pdf" class="btn" download>
+        ⬇ Descargar PDF
+    </a>
+    
+    <br><br>
+    <a href="pensamiento.html" class="btn">⬅ Regresar</a>
+</div>
+
+</body>
+</html>

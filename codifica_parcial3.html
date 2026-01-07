@@ -1,0 +1,235 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Codifica Software - Parcial 3</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #00995a, #00a86b, #00744c);
+        background-size: 300% 300%;
+        animation: moverFondo 10s ease infinite;
+        color: white;
+    }
+
+    @keyframes moverFondo {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .container {
+        width: 80%;
+        background: rgba(255,255,255,0.15);
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 15px;
+        backdrop-filter: blur(6px);
+    }
+
+    .accordion-item {
+        margin-top: 20px;
+        border-radius: 12px;
+        overflow: hidden;
+        background: rgba(0,0,0,0.25);
+    }
+
+    .accordion-item input { display: none; }
+
+    .accordion-title {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px;
+        cursor: pointer;
+        font-weight: bold;
+        color: #ffe66d;
+    }
+
+    .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 15px;
+        transition: max-height 0.4s ease, padding 0.4s ease;
+    }
+
+    .accordion-item input:checked ~ .accordion-content {
+        max-height: 350px;
+        padding: 15px;
+    }
+
+    .arrow { transition: transform 0.3s ease; }
+
+    .accordion-item input:checked + label .arrow {
+        transform: rotate(180deg);
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 18px;
+        background: #006C46;
+        color: white;
+        text-decoration: none;
+        border-radius: 12px;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>💻 Parcial 3</h1>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p3">
+        <label class="accordion-title" for="p3">
+            Planeación del Proyecto
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                En este parcial se estudian los fundamentos de la planeación,
+                organización de proyectos y análisis de requerimientos para
+                el desarrollo de software.
+            </p>
+            <p>
+                El alumno aprende a definir objetivos, alcances y recursos
+                necesarios para iniciar un proyecto correctamente.
+            </p>
+        </div>
+    </div>
+
+    <!-- TEMAS AGREGADOS -->
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p4">
+        <label class="accordion-title" for="p4">
+            Análisis de Requerimientos
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                El análisis de requerimientos consiste en identificar las necesidades
+                del usuario y definir qué funciones debe cumplir el software.
+            </p>
+            <p>
+                En esta etapa se recopila información mediante entrevistas, observación
+                y documentación para evitar errores durante el desarrollo.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p5">
+        <label class="accordion-title" for="p5">
+            Diseño del Software
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                El diseño del software define la estructura del sistema,
+                la organización de los módulos y la interacción entre ellos.
+            </p>
+            <p>
+                En esta fase se pueden crear diagramas, bocetos de interfaces
+                y modelos que ayuden a visualizar el funcionamiento del programa.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p6">
+        <label class="accordion-title" for="p6">
+            Desarrollo del Proyecto
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Durante el desarrollo se escribe el código del programa
+                siguiendo la planeación y el diseño previamente establecidos.
+            </p>
+            <p>
+                El programador debe aplicar buenas prácticas para lograr
+                un software funcional, ordenado y fácil de mantener.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p7">
+        <label class="accordion-title" for="p7">
+            Pruebas del Software
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Las pruebas permiten detectar errores y fallos en el sistema
+                antes de su entrega final.
+            </p>
+            <p>
+                Se verifican las funciones, el rendimiento y el correcto
+                funcionamiento del software en diferentes situaciones.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p8">
+        <label class="accordion-title" for="p8">
+            Documentación del Proyecto
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                La documentación es fundamental para explicar el funcionamiento
+                del software y facilitar su uso y mantenimiento.
+            </p>
+            <p>
+                Incluye manuales de usuario, diagramas, comentarios en el código
+                y reportes del desarrollo del proyecto.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p9">
+        <label class="accordion-title" for="p9">
+            Importancia del Parcial 3
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Este parcial es importante porque enseña al estudiante a
+                planear y desarrollar proyectos de software de forma ordenada,
+                aplicando todas las etapas del proceso.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p10">
+        <label class="accordion-title" for="p10">
+            Conclusión
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                En conclusión, el Parcial 3 de Codifica Software permite comprender
+                cómo se organiza y desarrolla un proyecto desde la planeación
+                hasta la documentación final.
+            </p>
+        </div>
+    </div>
+
+    <!-- FIN DE TEMAS AGREGADOS -->
+
+    <a href="pdf/Codifica_3_parcial.pdf" target="_blank" class="btn">📄 Abrir PDF</a>
+    <a href="pdf/Codifica_3_parcial.pdf" class="btn" download>⬇ Descargar PDF</a>
+    <br><br>
+    <a href="codifica.html" class="btn">⬅ Regresar al inicio</a>
+</div>
+
+</body>
+</html>

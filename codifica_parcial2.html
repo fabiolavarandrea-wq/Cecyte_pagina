@@ -1,0 +1,230 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Codifica Software - Parcial 2</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #00995a, #00a86b, #00744c);
+        background-size: 300% 300%;
+        animation: moverFondo 10s ease infinite;
+        color: white;
+    }
+
+    @keyframes moverFondo {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .container {
+        width: 80%;
+        background: rgba(255,255,255,0.15);
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 15px;
+        backdrop-filter: blur(6px);
+    }
+
+    .accordion-item {
+        margin-top: 20px;
+        border-radius: 12px;
+        overflow: hidden;
+        background: rgba(0,0,0,0.25);
+    }
+
+    .accordion-item input { display: none; }
+
+    .accordion-title {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px;
+        cursor: pointer;
+        font-weight: bold;
+        color: #ffe66d;
+    }
+
+    .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 15px;
+        transition: max-height 0.4s ease, padding 0.4s ease;
+    }
+
+    .accordion-item input:checked ~ .accordion-content {
+        max-height: 400px;
+        padding: 15px;
+    }
+
+    .arrow { transition: transform 0.3s ease; }
+
+    .accordion-item input:checked + label .arrow {
+        transform: rotate(180deg);
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 18px;
+        background: #006C46;
+        color: white;
+        text-decoration: none;
+        border-radius: 12px;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>💻 Codifica Software - Parcial 2</h1>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p2">
+        <label class="accordion-title" for="p2">
+            Significado de comandos en NetBeans
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                JOptionPane es una clase que pertenece al paquete javax.swing y se utiliza
+                para crear cuadros de diálogo interactivos en aplicaciones gráficas desarrolladas en Java.
+            </p>
+            <p>
+                Esta clase permite mostrar mensajes de forma sencilla, solicitar la entrada
+                de datos al usuario y presentar opciones como botones de aceptar, cancelar o elegir respuestas.
+            </p>
+            <p>
+                Algunos de los cuadros de diálogo más comunes son:
+                mensajes informativos, mensajes de advertencia, solicitudes de entrada de texto
+                y preguntas con opciones múltiples.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p3">
+        <label class="accordion-title" for="p3">
+            Procedimiento para crear un proyecto gráfico en NetBeans
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Primero se debe abrir el entorno de desarrollo NetBeans en el equipo.
+            </p>
+            <p>
+                Después, en el menú principal se selecciona la opción "File" y luego "New Project".
+                En la ventana emergente se elige la categoría Java y la opción "Java Application".
+            </p>
+            <p>
+                Se configuran los datos del proyecto como el nombre y la ubicación,
+                y posteriormente se agrega una interfaz gráfica para comenzar el diseño
+                de la aplicación.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p4">
+        <label class="accordion-title" for="p4">
+            ¿Qué es la materia Codifica Software?
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Codifica Software es una materia enfocada en el aprendizaje de la programación,
+                donde el estudiante desarrolla habilidades para crear, analizar y mejorar programas
+                utilizando lenguajes de programación.
+            </p>
+            <p>
+                En esta asignatura se aprende a pensar de manera lógica y estructurada
+                para resolver problemas mediante el uso de algoritmos y código.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p5">
+        <label class="accordion-title" for="p5">
+            Objetivos de la materia
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>• Desarrollar la lógica de programación.</p>
+            <p>• Aprender a crear programas funcionales y bien estructurados.</p>
+            <p>• Diseñar interfaces gráficas básicas.</p>
+            <p>• Resolver problemas utilizando algoritmos.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p6">
+        <label class="accordion-title" for="p6">
+            Contenidos principales de Codifica Software
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>• Variables y tipos de datos.</p>
+            <p>• Estructuras de control (if, for, while).</p>
+            <p>• Métodos y clases.</p>
+            <p>• Programación orientada a objetos.</p>
+            <p>• Creación de interfaces gráficas.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p7">
+        <label class="accordion-title" for="p7">
+            Herramientas utilizadas
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Las principales herramientas utilizadas en esta materia son el entorno
+                de desarrollo NetBeans, el lenguaje de programación Java y librerías como Swing
+                para el diseño de interfaces gráficas.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p8">
+        <label class="accordion-title" for="p8">
+            Importancia de la materia
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Codifica Software es importante porque desarrolla habilidades tecnológicas,
+                fomenta el pensamiento lógico y prepara al estudiante para continuar
+                estudios relacionados con la informática y el desarrollo de software.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p9">
+        <label class="accordion-title" for="p9">
+            Conclusión
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                En conclusión, la materia de Codifica Software brinda conocimientos fundamentales
+                para la programación, permitiendo al estudiante crear aplicaciones funcionales
+                y comprender el funcionamiento del software en la vida cotidiana.
+            </p>
+        </div>
+    </div>
+
+    <a href="pdf/Codifica_2_parcial.pdf" target="_blank" class="btn">📄 Abrir PDF</a>
+    <a href="pdf/Codifica_2_parcial.pdf" class="btn" download>⬇ Descargar PDF</a>
+    <br><br>
+    <a href="codifica.html" class="btn">⬅ Regresar al inicio</a>
+</div>
+
+</body>
+</html>

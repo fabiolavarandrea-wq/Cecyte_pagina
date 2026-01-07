@@ -1,0 +1,337 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Implementa Software - Parcial 1</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #00995a, #00a86b, #00744c);
+        background-size: 300% 300%;
+        animation: moverFondo 10s ease infinite;
+        color: white;
+    }
+
+    @keyframes moverFondo {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .container {
+        width: 80%;
+        background: rgba(255,255,255,0.15);
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 15px;
+        backdrop-filter: blur(6px);
+    }
+
+    h1, h2 {
+        color: white;
+    }
+
+    .respuesta {
+        color: white;
+    }
+
+    /* ACCORDION */
+    .accordion-item {
+        margin-top: 15px;
+        border-radius: 12px;
+        overflow: hidden;
+        background: rgba(0,0,0,0.2);
+    }
+
+    .accordion-item input {
+        display: none;
+    }
+
+    .accordion-title {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        cursor: pointer;
+        font-weight: bold;
+        color: #ffe66d;
+        background: rgba(0,0,0,0.25);
+    }
+
+    .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 15px;
+        transition: max-height 0.4s ease, padding 0.4s ease;
+    }
+
+    .accordion-item input:checked ~ .accordion-content {
+        max-height: 300px;
+        padding: 15px;
+    }
+
+    .arrow {
+        transition: transform 0.3s ease;
+    }
+
+    .accordion-item input:checked + label .arrow {
+        transform: rotate(180deg);
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 18px;
+        background: #006C46;
+        color: white;
+        text-decoration: none;
+        border-radius: 12px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #00A86B;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>📘 Parcial 1</h1>
+
+    <h2>Información sobre Bases de Datos para un Proyecto</h2>
+
+    <p class="respuesta">
+        En este parcial se estudian los fundamentos de la planeación,
+        organización de proyectos y análisis de requerimientos para
+        el desarrollo de software.
+    </p>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p1t1">
+        <label class="accordion-title" for="p1t1">
+            ¿Qué es un Gestor de Base de Datos?
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Un sistema gestor de bases de datos (SGBD) permite crear,
+                administrar y consultar información de forma eficiente,
+                funcionando como intermediario entre usuarios y bases de datos,
+                actuando como una interfaz entre los datos, los usuarios y las 
+                aplicaciones para definir, manipular, asegurar y recuperar información de
+                forma eficiente y segura. Permite realizar tareas como almacenar, 
+                consultar, modificar y eliminar datos, asegurando su integridad y consistencia.
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p1t2">
+        <label class="accordion-title" for="p1t2">
+            Tipos de Bases de Datos
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>1. Relacionales: organizan los datos en tablas.</p>
+            <p>2. Bases de Datos en la Nube: almacenan información en servicios cloud.</p>
+            <p>3. Clave-Valor: Almacenan datos como pares clave-valor, muy rápidas para búsquedas.</p>
+            <p>4. Documentales: Guardan datos en documentos flexibles (JSON, XML).</p>
+            <p>5. Grafos: Ideales para datos con relaciones complejas (nodos y aristas).</p>
+            <p>6. Columnar: Optimizadas para consultas analíticas sobre grandes volúmenes de datos.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p1t3">
+        <label class="accordion-title" for="p1t3">
+            ¿Qué es un Diagrama Entidad-Relación y para qué sirve?
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Un Diagrama Entidad–Relación es una representación gráfica
+                que se usa para mostrar cómo se organizan los datos de un sistema
+                antes de crear una base de datos.
+            </p>
+            <p>
+                Tambien es una herramienta gráfica y conceptual para diseñar bases de datos
+                , representando visualmente las Entidades (cosas reales como clientes, productos),
+                sus Atributos (sus características, como nombre, precio) y las Relaciones 
+                (cómo se conectan, como un cliente compra productos). Es fundamental para modelar
+                la estructura lógica de la información, utilizando símbolos como rectángulos para
+                entidades y óvalos para atributos, definiendo también la Cardinalidad 
+                (uno a uno, uno a muchos, muchos a muchos) para precisar estas conexiones. 
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p1t4">
+        <label class="accordion-title" for="p1t4">
+            ¿Qué es una llave primaria?
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Identificador único, llave foranea (foreign):
+                establecer y realizar la creación entre 2 tablas
+            </p>
+            <p>
+                Es un campo o conjunto de campos que identifica de forma
+                única cada registro (fila) en una tabla, asegurando que
+                no haya duplicados y permitiendo una recuperación y 
+                vinculación eficiente de datos, como un número de 
+                identificación de empleado o ISBN de un libro. Es
+                crucial para la integridad de los datos y para 
+                establecer relaciones con otras tablas a través de las claves foráneas. 
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p1t5">
+        <label class="accordion-title" for="p1t5">
+            ¿Qué es el SGBD?
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Es un Software que permite crear, gestionar o modificar el
+                contenido de bases de datos, actuando como interfaz
+                entre el usuario/aplicaciones y los datos para 
+                almacenar, recuperar, modificar y eliminar 
+                información de forma eficiente y segura, con ejemplos 
+                populares como MySQL, Oracle y SQL Server. 
+                Hay dos tipos de SGBD:
+            </p>
+            <p>
+                Relacionales: Utilizan tablas para almacenar datos.
+            </p>
+            <p>
+                NoSQL
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+    <input type="checkbox" id="p1t6">
+    <label class="accordion-title" for="p1t6">
+        ¿Qué elementos tiene un Diagrama Entidad-Relación?
+        <span class="arrow">▼</span>
+    </label>
+       <div class="accordion-content">
+        <p>
+            Consta con tres o más tablas dependiendo de la cantidad de atributos
+            que agregues, por ejemplo:
+        </p>
+
+        <!-- IMAGEN CON ZOOM -->
+        <input type="checkbox" class="zoom-check" id="z5">
+        <label for="z5">
+            <img src="imagenes/diagrama_entidad_relacion.png" class="zoom-img" alt="Elementos del DER">
+        </label>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p1t7">
+        <label class="accordion-title" for="p1t7">
+            ¿Qué es XAMPP?
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Es un entorno de desarrollo web gratuito 
+                y de código abierto que incluye Apache (servidor web), 
+                MariaDB (base de datos), PHP y Perl, permitiendo a los 
+                desarrolladores crear y probar sitios web dinámicos en 
+                su propio ordenador local antes de publicarlos en internet. 
+                Su nombre es un acrónimo que significa X (cualquier sistema operativo: 
+                Windows, Linux, macOS), Apache, MariaDB/MySQL, PHP y Perl. 
+                Es ideal para principiantes y profesionales, ya que simplifica 
+                la instalación y configuración de un servidor completo.  
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p1t8">
+        <label class="accordion-title" for="p1t8">
+            ¿Qué significan las letras de XAMPP?
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                X: Indica que es multiplataformas puede funcionar en diferentes
+                sistemas operativos.
+            </p>
+            <p>
+                A: Servidor Web
+            </p>
+            <p>
+                M: Es de MySQL, que es un sistema de gestion de base de datos
+            </p>
+            <p>
+                P: La primera P es de PHP, que es un lenguaje de Programación
+            </p>
+            <p>
+                P: La segunda P es de Perl, que es otro lenguaje de Programación
+            </p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <input type="checkbox" id="p1t9">
+        <label class="accordion-title" for="p1t9">
+            ¿Qué significan los siguientes comandos de bases de datos?
+            <span class="arrow">▼</span>
+        </label>
+        <div class="accordion-content">
+            <p>
+                Query=Consulta: (Es una solicitud) que se envía a una base de datos para
+                obtener información especifica.
+            </p>
+            <p>
+                Select: (Es una instrucción) utilizanda para especificar que columnas
+                de que tablas deceas obtener así como filtros y condiciones para
+                refinar resultados.
+            </p>
+            <p>
+                Insert: (Instrucción) para regresar nuevos registros a una tabla
+                en una base de datos.
+            </p>
+            <p>
+                Update: (Es una instrucción) para modificar registros existentes en una tabla de base
+                de datos segun ciertas condiciones.
+            </p>
+            <p>
+                Delete: (Instrucción) para borrar registros de una tabla en una base de datos
+                y no se pueden recuperar sin copia de seguridad.
+            </p>
+            <p>
+                Create: (Instrucción) para crear objetos en una base de datos como las tablas,
+                indices y otras cosas más.
+            </p>
+            <p>
+                Use: (Instrucción) utilizada para selecciionar una base de datos especifica.
+            </p>
+        </div>
+    </div>
+
+    <p>
+        Si quieres ver más ejemplos de Bases de Datos puedes ver el siguiente PDF
+    </p>
+
+    <h2>📄 Documento PDF del Parcial</h2>
+
+    <a href="pdf/Implementa_1_parcial.pdf" class="btn" target="_blank">📖 Abrir PDF</a>
+    <a href="pdf/Implementa_1_parcial.pdf" class="btn" download>⬇ Descargar PDF</a>
+    <a href="implementa.html" class="btn">⬅ Regresar al inicio</a>
+</div>
+
+</body>
+</html>
